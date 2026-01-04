@@ -1,0 +1,79 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.app {
+  background: #fff;
+  padding: 25px;
+  border-radius: 14px;
+  width: 320px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.output {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 10px;
+}
+
+.output input {
+  flex: 1;
+  padding: 8px;
+}
+
+.output button {
+  padding: 8px;
+  cursor: pointer;
+}
+
+label {
+  display: block;
+  margin: 10px 0;
+}
+
+.options label {
+  display: block;
+}
+
+.strength {
+  margin: 15px 0;
+}
+
+.bar {
+  height: 6px;
+  background: #ddd;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+#strengthBar {
+  height: 100%;
+  width: 50%;
+  background: orange;
+  transition: 0.3s;
+}
+
+#generateBtn {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: #667eea;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 6px;
+}
